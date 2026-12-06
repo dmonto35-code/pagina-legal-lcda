@@ -1,0 +1,9 @@
+body{margin:0;background:#f7f4ee;color:#1f2a30;font:17px/1.65 Georgia,"Times New Roman",serif}
+main{max-width:720px;margin:0 auto;padding:48px 24px 72px}
+.marca{font:600 13px/1 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#2f6f73}
+.marca a{color:inherit;text-decoration:none}
+h1{font-size:30px;line-height:1.25;margin:.4em 0 .2em}
+h2{font:600 18px/1.4 system-ui,sans-serif;margin:2em 0 .4em;color:#2f6f73}
+.fecha{color:#6b7478;font:14px system-ui,sans-serif}
+a{color:#2f6f73}
+li{margin:.4em 0}
